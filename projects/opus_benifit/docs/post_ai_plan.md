@@ -1,7 +1,7 @@
 # Answering Feng Ji's "Most Important Question of the Post-AI Era": a quantified, step-by-step plan, with statistical and economic foundations
 
 > [!NOTE]
-> **Source basis.** Feng Ji (冯骥, Game Science / *Black Myth: Wukong*) published the essay 《后AI时代最重要的问题》 on his WeChat account in late November 2026. I worked from press summaries (The Paper, 36Kr, Zaobao, Sina, and others), not the full original text. All figures are rounded public approximations. They feed a **parametric model**, not a forecast: the model shows *how much*, *how fast*, and *under which conditions*. Every number comes from [postai_model.py](./postai_model.py) (core model) and [postai_stats_econ.py](./postai_stats_econ.py) (statistics and economics extensions, Section 7, fixed random seed), so you can rerun them with your own inputs.
+> **Source basis.** Feng Ji (冯骥, Game Science / *Black Myth: Wukong*) published the essay 《后AI时代最重要的问题》 on his WeChat account in late November 2026. I worked from press summaries (The Paper, 36Kr, Zaobao, Sina, and others), not the full original text. All figures are rounded public approximations. They feed a **parametric model**, not a forecast: the model shows *how much*, *how fast*, and *under which conditions*. Every number comes from [postai_model.py](../models/postai_model.py) (core model) and [postai_stats_econ.py](../models/postai_stats_econ.py) (statistics and economics extensions, Section 7, fixed random seed), so you can rerun them with your own inputs.
 
 ### Where statistics and economics are used
 

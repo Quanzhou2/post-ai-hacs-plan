@@ -10,8 +10,8 @@
 | **[HACS_post_ai_new_solution.pdf](./HACS_post_ai_new_solution.pdf)** | **7 页 A4 排版白皮书 PDF**（含矢量架构图、双账本数据图表与原生数学公式） | 汇报阅读、打印分享、直接查阅 |
 | **[docs/post_ai_comprehensive_review_and_plan.md](./docs/post_ai_comprehensive_review_and_plan.md)** | 完整版评审报告与 HACS 新方案全文（含逐项事实核查、公式审计与 Mermaid 图表） | 政策研究、经济学/统计学深度审阅 |
 | **[scripts/build_hacs_pdf.py](./scripts/build_hacs_pdf.py)** | 白皮书 HTML/SVG/MathML 到 PDF 的可复现构建脚本 | 二次修改与重新排版导出 |
-| **[references/post_ai_plan.md](./references/post_ai_plan.md)** | 对比原稿：方案 A（英文参数化触发模型版）及脚本 [postai_model.py](./references/postai_model.py)、[postai_stats_econ.py](./references/postai_stats_econ.py) | 溯源对比 |
-| **[references/post_ai_civilization_blueprint.md](./references/post_ai_civilization_blueprint.md)** | 对比原稿：方案 B / CEDS（中国本土三阶段系统工程版） | 溯源对比 |
+| **[projects/opus_benifit/](./projects/opus_benifit/)** | **完整原项目 A（对应方案 A：`post_ai_plan.md`）**：含 [README](./projects/opus_benifit/README.md)、[主方案](./projects/opus_benifit/docs/post_ai_plan.md)、Python 模型（[postai_model.py](./projects/opus_benifit/models/postai_model.py) / [postai_stats_econ.py](./projects/opus_benifit/models/postai_stats_econ.py)）及实测运行输出（[results/](./projects/opus_benifit/results/)） | 完整溯源对比与代码复现 |
+| **[projects/ai_benifit_all/](./projects/ai_benifit_all/)** | **完整原项目 B（对应方案 B / CEDS：`post_ai_civilization_blueprint.md`）**：含 [README](./projects/ai_benifit_all/README.md)、[主蓝图](./projects/ai_benifit_all/docs/post_ai_civilization_blueprint.md)、[经济学与统计学方法论附录](./projects/ai_benifit_all/docs/economics_statistics_methodology.md) 及 [极端情景压力测试与 FMEA 护栏](./projects/ai_benifit_all/docs/risk_fmea_and_stress_test.md) | 完整溯源对比与方法论核查 |
 
 ---
 

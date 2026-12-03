@@ -1,7 +1,7 @@
 # 冯骥“后AI时代最重要的问题”两份方案深度审计评估与全新综合落地方案（HACS）
 
 > [!NOTE]
-> **评审对象与方法**：本文对 [post_ai_plan.md](../references/post_ai_plan.md)（下称**方案A**，及其开源测算脚本 [postai_model.py](../references/postai_model.py)、[postai_stats_econ.py](../references/postai_stats_econ.py)）与 [post_ai_civilization_blueprint.md](../references/post_ai_civilization_blueprint.md)（下称**方案B / CEDS**）进行**事实核查、数理逻辑审计、政治经济学可落地性评估**。所有真实基准数据均已核对 2025—2026 年中国国家统计局、财政部、人社部、民政部、国家能源局、IEA 及美国 HHS 等权威公开口径；在此基础上，吸纳两方案精华、修复全部核心漏洞，重新推演并构建完整的新方案——**后AI时代“人本红利与文明韧性”自适应操作系统（Human-Centric Adaptive Civilization System, HACS）**。
+> **评审对象与方法**：本文对 [post_ai_plan.md](../projects/opus_benifit/docs/post_ai_plan.md)（下称**方案A**，及其开源测算脚本 [postai_model.py](../projects/opus_benifit/models/postai_model.py)、[postai_stats_econ.py](../projects/opus_benifit/models/postai_stats_econ.py)）与 [post_ai_civilization_blueprint.md](../projects/ai_benifit_all/docs/post_ai_civilization_blueprint.md)（下称**方案B / CEDS**）进行**事实核查、数理逻辑审计、政治经济学可落地性评估**。所有真实基准数据均已核对 2025—2026 年中国国家统计局、财政部、人社部、民政部、国家能源局、IEA 及美国 HHS 等权威公开口径；在此基础上，吸纳两方案精华、修复全部核心漏洞，重新推演并构建完整的新方案——**后AI时代“人本红利与文明韧性”自适应操作系统（Human-Centric Adaptive Civilization System, HACS）**。
 
 ---
 
@@ -51,7 +51,7 @@
 3. **【公司金融谬误】把“每年强制增发 1%—2% 股权”误判为“不扭曲投资”**
    - 对一家市盈率 P/E = 25—30（盈利收益率 3.3%—4.0%）的科技公司，每年无条件强制摊薄 2% 股权，在金融学上严格等价于征收 **50%—60% 的额外净利润税**（且叠加所得税与租金税），必然大幅推高股权融资成本 $r_e$、打击风投与原创创业意愿。这误读了 O'Keefe 等人原版“意外之财条款（Windfall Clause）”仅在**极端超额垄断利润**下才触发的本意。
 4. **【数理模型瑕疵（代码审计实锤）】**
-   - **Harberger 无谓损失（DWL）高估近一倍**：在 [postai_stats_econ.py](../references/postai_stats_econ.py#L53-L57) 中，代码将仅适用于极小税率的局部泰勒近似公式 $\text{DWL} \approx \frac{1}{2}e\tau^2/(1-\tau)$ 与等弹性税收函数 $R=\tau(1-\tau)^e$ 混用，得出 $\tau=0.7, e=0.25$ 时 DWL/税收高达 `39.4%`。按等弹性精确积分公式 $\text{DWL} = \frac{1-(1-\tau)^{1+e}}{1+e} - \tau(1-\tau)^e$ 验算，真实 DWL 仅占税基的 `10.4%`、占税收的 **`20.1%`**（误差近一倍）。
+   - **Harberger 无谓损失（DWL）高估近一倍**：在 [postai_stats_econ.py](../projects/opus_benifit/models/postai_stats_econ.py#L53-L57) 中，代码将仅适用于极小税率的局部泰勒近似公式 $\text{DWL} \approx \frac{1}{2}e\tau^2/(1-\tau)$ 与等弹性税收函数 $R=\tau(1-\tau)^e$ 混用，得出 $\tau=0.7, e=0.25$ 时 DWL/税收高达 `39.4%`。按等弹性精确积分公式 $\text{DWL} = \frac{1-(1-\tau)^{1+e}}{1+e} - \tau(1-\tau)^e$ 验算，真实 DWL 仅占税基的 `10.4%`、占税收的 **`20.1%`**（误差近一倍）。
    - **蒙特卡洛独立抽样失真**：脚本第 64—73 行把资本份额跃升 `ds`、GDP 增速 `g`、岗位替代率 `delta` 和再吸收率 `r` 作为完全独立随机变量抽样（且硬编码 $c_d=0.8$），忽视了“强 AI 冲击下高替代必然伴随高产出增长与低再吸收”的内生相关性。
    - **合成人口基尼严重偏低**：脚本第 86—98 行令工资与资本完全独立且全民持有帕累托资本，导致模拟前基尼系数仅 `0.342`（远低于中国真实 0.465 及美国 0.48），弱化了真实分配撕裂的烈度。
 5. **【交付结构单薄】偏重纯现金 UBI，缺乏抗通胀供给侧锁死机制**

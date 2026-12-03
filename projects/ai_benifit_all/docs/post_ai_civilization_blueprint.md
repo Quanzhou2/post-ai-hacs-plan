@@ -2,7 +2,7 @@
 
 > **响应命题**：冯骥《后AI时代最重要的问题》（2026年11月27日）——*“当人工智能在生产端大规模取代人类劳动后，整个社会应该如何看待人的价值？”*  
 > **方案定名**：**文明股本—公共服务—人类价值三维操作系统（Civilization Equity & Dignity System, CEDS）**  
-> **方法论体系**：现代宏观与公共经济学（任务生产函数、最优税制、福利分布分解、新凯恩斯动态通胀、博弈论）$\times$ 现代统计学与计量经济学（混合概率分布拟合、随机过程与滤波平滑、不确定性置信区间、两阶段整群因果推断与功效分析、经验贝叶斯收缩、CUSUM 变点检测）。  
+> **方法论体系**：现代宏观与公共经济学（任务生产函数、最优税制、福利分布分解、新凯恩斯动态通胀、博弈论） $\times$ 现代统计学与计量经济学（混合概率分布拟合、随机过程与滤波平滑、不确定性置信区间、两阶段整群因果推断与功效分析、经验贝叶斯收缩、CUSUM 变点检测）。  
 > **数据锚点**：中国国家统计局、财政部、人社部、国家能源局及 IDC 发布的 2025—2026 年真实统计基准（全部货币测算统一采用 **2025 年不变价格**）。
 
 ---
@@ -31,15 +31,21 @@
 
 采用 Acemoglu-Restrepo（2018）连续任务生产函数，将全社会生产任务映射至 $i \in [0, 1]$，其中 $[0, I]$ 为自动化/AI 接管任务，$(I, 1]$ 为人类专属任务：
 
-$$Y = A \left[ \int_0^I y(i)^{\frac{\sigma-1}{\sigma}} \, di + \int_I^1 y(i)^{\frac{\sigma-1}{\sigma}} \, di \right]^{\frac{\sigma}{\sigma-1}}$$
+$$
+Y = A \left[ \int_0^I y(i)^{\frac{\sigma-1}{\sigma}} \, di + \int_I^1 y(i)^{\frac{\sigma-1}{\sigma}} \, di \right]^{\frac{\sigma}{\sigma-1}}
+$$
 
 在常规脑力任务中，AI 算力智力资本 $K_I$ 与人类脑力的替代弹性 $\sigma > 1$（实证估计 $\sigma \in [2.5, 6.0]$）。随着单位等效智能成本 $p_I$ 按每年 60%–80% 下降且自动化前沿 $I \to 1$，人类劳动报酬份额 $s_L$ 满足：
 
-$$s_L(I, p_I) = \frac{1 - I}{1 - I + I \cdot \left(\frac{\gamma_I / p_I}{\gamma_L / w}\right)^{\sigma - 1}} \xrightarrow{p_I \to 0,\; I \to 1} 0$$
+$$
+s_L(I, p_I) = \frac{1 - I}{1 - I + I \cdot \left(\frac{\gamma_I / p_I}{\gamma_L / w}\right)^{\sigma - 1}} \xrightarrow{p_I \to 0,\; I \to 1} 0
+$$
 
 由凯恩斯异质性边际消费倾向方程（劳动阶层 $c_L \approx 0.70\text{–}0.85$，资本所有者 $c_K \approx 0.12\text{–}0.20$）：
 
-$$\frac{C}{Y} = c_K + (c_L - c_K) s_L, \qquad Y_{\text{realized}} = \min\big(Y_{\text{potential}},\; C(s_L) + I_{\text{inv}} + G + NX\big)$$
+$$
+\frac{C}{Y} = c_K + (c_L - c_K) s_L, \qquad Y_{\text{realized}} = \min\big(Y_{\text{potential}},\; C(s_L) + I_{\text{inv}} + G + NX\big)
+$$
 
 当 $s_L$ 从 2025 年中国基线 ~52% 坍缩至 32%（2035无干预情景），即使供给潜能暴涨，宏观消费率也会从 `39.9%` 骤降至 `32.6%`，爆发**“物理极大丰裕 + 货币极大通缩”的有效需求休克**。因此，分配重构不是慈善，而是宏观系统维持动态闭合的**必要物理守恒条件**。
 
@@ -103,28 +109,50 @@ flowchart TB
 古典宏观经济学（Chamley 1986; Judd 1985）曾论证长期最优资本税率为零，因为对资本回报征税会复利式扭曲跨期储蓄。但 **Straub & Werning（*AER*, 2020）** 与 **Korinek & Stiglitz（2021）** 严格证明：当经济体同时满足 **(a) 居民跨期替代弹性 $\text{IES} < 1$**、**(b) 存在借贷约束与财富高度集中**、**(c) AI 资本收益中包含巨额基于公共语料与网络效应的纯经济租金（Pure Rent）** 时，长期最优资本/股权提取率严格为正。
 - **NCEF 机制（文明公地特许权入股 CCEL）**：对中国境内年营收超 **5 亿元**的成熟 AI/高自动化企业，每年定向增发 **1.5%–2.5% 无表决权优先股**注入国家文明股本基金（存量叠加 20%–30% 国有资本战略划转，按 2025 年末 152.2 万亿国有权益基数形成 30.4 万亿初始基座）。它不抽干研发期现金流、不抬高边际资本重置成本、且因**无表决权被动指数化持股**而完全规避“国进民退”治理风险。
 - **AVAC 机制（消除对雇人的税收歧视）**：同步将企业端基本养老与失业保险费率从 ~16%–17% 阶梯下调至 **0%–4%**，改对企业非人力超额增加值征税：
-  $$\text{Base}_{\text{AVAC}} = \max\big(0,\; VA_{\text{firm}} - W_{\text{human}} - I_{\text{R\&D}}\big), \qquad \tau_{\text{AVAC}}(\theta) = \tau_0 + \lambda \cdot \max(0,\; \theta_{\text{firm}} - 0.45)$$
-  其中 $\theta_{\text{firm}} = 1 - W_{\text{human}} / VA_{\text{firm}}$ 为企业自动化替代指数，研发支出 $I_{\text{R\&D}}$ 实行 **100% 税前全额扣除**，严格满足 Diamond-Mirrlees 生产前沿无扭曲要求。
+
+$$
+\text{Base}_{\text{AVAC}} = \max\big(0,\; VA_{\text{firm}} - W_{\text{human}} - I_{\text{R\&D}}\big), \qquad \tau_{\text{AVAC}}(\theta) = \tau_0 + \lambda \cdot \max(0,\; \theta_{\text{firm}} - 0.45)
+$$
+
+其中 $\theta_{\text{firm}} = 1 - W_{\text{human}} / VA_{\text{firm}}$ 为企业自动化替代指数，研发支出 $I_{\text{R\&D}}$ 实行 **100% 税前全额扣除**，严格满足 Diamond-Mirrlees 生产前沿无扭曲要求。
 
 #### 证明二：不会“养懒汉”的计量经济学验证（Slutsky 方程与 Frisch 劳动供给弹性）
 传统低保制造懒汉的根源是**“福利悬崖”**——一旦收入超 851 元即取消低保，隐性边际税率（EMTR）高达 **100%**。CEDS 取消一切福利悬崖（UBD 永不扣减），公民劳动工时变动遵循 **Slutsky 劳动供给分解方程**：
 
-$$\frac{\Delta h}{h} = \underbrace{\varepsilon_{\text{sub}} \cdot \frac{\Delta(1 - \tau_{\text{eff}})}{1 - \tau_{\text{eff}}}}_{\text{替代效应（减社保税楔 } > 0\text{）}} + \underbrace{\varepsilon_{\text{inc}} \cdot \frac{\Delta D}{Y_i}}_{\text{收入效应（无条件分红 } < 0\text{）}}$$
+$$
+\frac{\Delta h}{h} = \underbrace{\varepsilon_{\text{sub}} \cdot \frac{\Delta(1 - \tau_{\text{eff}})}{1 - \tau_{\text{eff}}}}_{\text{替代效应（减社保税楔 } > 0\text{）}} + \underbrace{\varepsilon_{\text{inc}} \cdot \frac{\Delta D}{Y_i}}_{\text{收入效应（无条件分红 } < 0\text{）}}
+$$
 
 引用国际大规模现金转移自然实验与随机对照试验（RCT）的计量元分析（Marinescu 2018 阿拉斯加永久基金研究；Hoynes & Rothstein 2019 *Annual Review of Economics*）：无条件分红的劳动供给收入弹性极低，实证集中于 $\varepsilon_{\text{inc}} \in [-0.05,\; -0.12]$，而高技能群体替代弹性 $\varepsilon_{\text{sub}} \approx 0.25\text{–}0.40$。代入两组典型群体精算：
 - **前沿科研、创意与高技能创业群体**：社保税楔减免使净留存率 $(1 - \tau_{\text{eff}})$ 提升约 `+10%`，分红占总收入比 $\Delta D / Y_i \approx 5\%$：
-  $$\frac{\Delta h_{\text{high}}}{h_{\text{high}}} = 0.30 \times (+10\%) + (-0.08) \times 5\% = +3.0\% - 0.4\% = \mathbf{+2.6\%}$$
+
+$$
+\frac{\Delta h_{\text{high}}}{h_{\text{high}}} = 0.30 \times (+10\%) + (-0.08) \times 5\% = +3.0\% - 0.4\% = \mathbf{+2.6\%}
+$$
+
   叠加上 Arrow-Pratt 风险厌恶模型中“基本生存兜底大幅降低创业与原创试错风险”，高创造性劳动供给反而**显著上升**！
 - **低效血汗/重复性体力与初级白领群体**：$\Delta(1-\tau)/(1-\tau) \approx +6\%$，分红占收入比 $\Delta D / Y_i \approx 60\%$，$\varepsilon_{\text{sub}} \approx 0.20, \varepsilon_{\text{inc}} \approx -0.10$：
-  $$\frac{\Delta h_{\text{low}}}{h_{\text{low}}} = 0.20 \times (+6\%) + (-0.10) \times 60\% = +1.2\% - 6.0\% = \mathbf{-4.8\%}$$
+
+$$
+\frac{\Delta h_{\text{low}}}{h_{\text{low}}} = 0.20 \times (+6\%) + (-0.10) \times 60\% = +1.2\% - 6.0\% = \mathbf{-4.8\%}
+$$
+
   这部分工时有序退出高强度的 996 低效岗位（或转入育儿、照护与重返教育），恰好**无痛吸收 AI 自动化释放的冗余劳动力**！
 
 #### 证明三：反通胀与防通缩双稳态控制（两部门价格弹性 + 新凯恩斯菲利普斯曲线 NKPC）
 1. **结构性防房租暴涨（两部门供给弹性模型）**：对高弹性 AI 生产部门 $E$（$\varepsilon_{S,E} \to \infty$）与刚性供给部门 $I$（核心地段住房、稀缺专家医疗，$\varepsilon_{S,I} \approx 0.2$），价格变动率满足：
-   $$\pi_j = \frac{\frac{\Delta D_j}{D_j} - \frac{\Delta S_j}{S_j}}{\varepsilon_{S,j} + \varepsilon_{D,j}}$$
+
+$$
+\pi_j = \frac{\frac{\Delta D_j}{D_j} - \frac{\Delta S_j}{S_j}}{\varepsilon_{S,j} + \varepsilon_{D,j}}
+$$
+
    CEDS 通过**零基础货币超发（$\Delta M_0 = 0$）+ UBS 将基本安居/医疗/能源移出竞价市场（$\Delta D_I^{\text{market}} \approx 0$）+ 梯度土地价值税 LVT 打击囤房 + 数币智能合约禁入杠杆炒房**四重隔离，彻底阻断刚性部门通胀。
 2. **总量防通缩螺旋（NKPC + 费雪货币方程联动）**：新凯恩斯菲利普斯曲线叠加 AI 技术成本下降冲击 $-\delta_{\text{AI},t} \in [-1.5\%, -3.5\%]$：
-   $$\pi_t = \beta \, \mathbb{E}_t[\pi_{t+1}] + \kappa (y_t - y_t^*) - \delta_{\text{AI},t} + \varepsilon_t$$
+
+$$
+\pi_t = \beta \, \mathbb{E}_t[\pi_{t+1}] + \kappa (y_t - y_t^*) - \delta_{\text{AI},t} + \varepsilon_t
+$$
+
    结合费雪方程 $M_t V_t = P_t Y_t$，数字人民币智能合约通过动态调节定向消费额度的有效期，直接调控货币流通速度 $V_t$：当核心 CPI 低于 `1.0%` 时加速 $V_t$ 推升 $(y_t - y_t^*)$ 对冲通缩；高于 `3.5%` 时自动将部分分红转入长期免税养老储蓄压低 $V_t$，将长期通胀精准钉在 **+1.5% 至 +2.5%** 黄金锚点。
 
 #### 证明四：防止资本与算力外逃的国际博弈均衡（子博弈精炼纳什均衡）
@@ -132,11 +160,15 @@ $$\frac{\Delta h}{h} = \underbrace{\varepsilon_{\text{sub}} \cdot \frac{\Delta(1
 
 企业选择“扎根中国境内”成为**严格占优策略（Incentive Compatibility）**的精确充要条件为：
 
-$$m R_{\text{CN}} - \tau_{\text{eff}} R_{\text{CN}} + \Delta c_{\text{energy}} + S_{\text{R\&D}} \;>\; m R_{\text{CN}} - \tau_{\text{CBAM}} R_{\text{CN}} - L_{\text{mig}}$$
+$$
+m R_{\text{CN}} - \tau_{\text{eff}} R_{\text{CN}} + \Delta c_{\text{energy}} + S_{\text{R\&D}} \;>\; m R_{\text{CN}} - \tau_{\text{CBAM}} R_{\text{CN}} - L_{\text{mig}}
+$$
 
 化简得跨境边境税定价护栏：
 
-$$\tau_{\text{CBAM}} \;>\; \tau_{\text{eff}} - \frac{\Delta c_{\text{energy}} + S_{\text{R\&D}} + L_{\text{mig}}}{R_{\text{CN}}}$$
+$$
+\tau_{\text{CBAM}} \;>\; \tau_{\text{eff}} - \frac{\Delta c_{\text{energy}} + S_{\text{R\&D}} + L_{\text{mig}}}{R_{\text{CN}}}
+$$
 
 **均衡结论**：只要立法坚持**目的地征缴原则（Destination-Based）**，设定 $\tau_{\text{CBAM}} = \tau_{\text{eff}} + 2\%$（在境内支付清算网关自动课征），任何想赚取中国 14 亿人超大规模高消费市场利润的企业，**迁出不仅无法避税，反而平白丧失绿电成本优势与研发补贴**，纳什均衡唯一解为“留在中国持续投资研发”。
 
@@ -176,7 +208,9 @@ $$\tau_{\text{CBAM}} \;>\; \tau_{\text{eff}} - \frac{\Delta c_{\text{energy}} + 
 
 根据 **Kakwani（1977）— Lambert 精确基尼分解定理**（忽略极小的跨序重排项 $R$）：
 
-$$\Delta G = G_{\text{post}} - G_{\text{pre}} = -f \cdot (C_T - C_B)$$
+$$
+\Delta G = G_{\text{post}} - G_{\text{pre}} = -f \cdot (C_T - C_B)
+$$
 
 | 测算年份与宏观指标 | 无干预放任演化 | CEDS 实施后均衡结果 | 精确数理推导过程 |
 | :--- | :---: | :---: | :--- |
@@ -210,12 +244,15 @@ xychart-beta
     bar [5.6, 18.58, 56.0]
     line [7.4, 28.2, 92.4]
 ```
+
 *(下折线：P10 慢 AI 情景；柱状：P50 基准情景；上折线：P90 强 AGI 情景)*
 
 **马科维茨负相关天然对冲定理（Why Endogenous Funding Eliminates Forecast Risk）**：  
 设公民总收入为随机变量 $W_t = w_t L_t(\theta_t) + D_t(\theta_t)$，其方差满足：
 
-$$\operatorname{Var}(W_t) = \operatorname{Var}(w_t L_t) + \operatorname{Var}(D_t) + 2\operatorname{Cov}\big(w_t L_t,\; D_t\big)$$
+$$
+\operatorname{Var}(W_t) = \operatorname{Var}(w_t L_t) + \operatorname{Var}(D_t) + 2\operatorname{Cov}\big(w_t L_t,\; D_t\big)
+$$
 
 由于 $D_t$ 内生绑定于 AI 自动化替代率 $\theta_t$ 与资本产出，而工资 $w_t L_t$ 与 $\theta_t$ 严格负相关，因此 **$\operatorname{Cov}(w_t L_t, D_t) < 0$**：
 - 若 AI 发展慢于预期（P10），红利池偏小，但**劳动岗位与工资份额依然丰厚**，无需过度依赖分红；
@@ -227,9 +264,17 @@ $$\operatorname{Var}(W_t) = \operatorname{Var}(w_t L_t) + \operatorname{Var}(D_t
 针对“NCEF 持有大量股权，股市暴跌 30% 会不会导致居民下个月分红腰斩？”的尖锐问题，引入金融统计学与时间序列滤波解：
 1. **波动率拖累修正（Volatility Drag）**：设股票市场算术年均收益率 $\mu_r = 8.5\%$、年化波动率 $\sigma_r = 16\%$，由几何布朗运动与 Itô 引理，长期真实复利增长率（几何均值）为 $r_{\text{geo}} = \mu_r - \frac{1}{2}\sigma_r^2 = 8.5\% - \frac{1}{2}(0.16)^2 = \mathbf{7.22\%}$。本方案 T1–T3 仅设定 **4.0%–5.0%** 提取率，严格低于 $r_{\text{geo}}$，从数学上保证基金真实购买力永续滚雪球而非坐吃山空。
 2. **AR(1) 指数平滑规则 + 1.5 年主权平准缓冲池**：设定年度分红发放额服从一阶自回归滤波（平滑系数 $\rho = 0.70$）：
-   $$D_t = \rho D_{t-1} + (1 - \rho)\left(\gamma \bar{V}_{t,3\text{yr}} + R_{\text{AVAC},t} + R_{\text{LVT},t}\right)$$
+
+$$
+D_t = \rho D_{t-1} + (1 - \rho)\left(\gamma \bar{V}_{t,3\text{yr}} + R_{\text{AVAC},t} + R_{\text{LVT},t}\right)
+$$
+
    根据平稳 AR(1) 方差传递公式：
-   $$\frac{\operatorname{Var}(D_t)}{\operatorname{Var}(Z_t)} = \frac{(1 - \rho)^2}{1 - \rho^2} = \frac{1 - \rho}{1 + \rho} = \frac{0.30}{1.70} = \mathbf{0.1765}$$
+
+$$
+\frac{\operatorname{Var}(D_t)}{\operatorname{Var}(Z_t)} = \frac{(1 - \rho)^2}{1 - \rho^2} = \frac{1 - \rho}{1 + \rho} = \frac{0.30}{1.70} = \mathbf{0.1765}
+$$
+
    即发放给公民的分红**方差直降 82.3%，标准差压缩至原波动的 42.0%（降幅 58.0%）**；叠加规模等于 1.5 年分红额的国债/现金平准缓冲池，即便遭遇 2008 年级别股灾，公民月度分红波动仍严格锁定在 **$\pm 3.5\%$** 以内！
 
 ### 4.3 沙盒试点的严谨因果推断与统计功效设计（Two-Stage Cluster-RCT + DID + SCM）
@@ -239,18 +284,34 @@ $$\operatorname{Var}(W_t) = \operatorname{Var}(w_t L_t) + \operatorname{Var}(D_t
 2. **精确统计功效与样本量计算（Power Analysis with ICC）**：
    - 目标：在双侧显著性水平 $\alpha = 0.05$（$z_{0.975} = 1.96$）、检验功效 $1 - \beta = 0.80$（$z_{0.80} = 0.84$）下，精准识别出微小但具政策意义的标准化效应量 $d = 0.15\sigma$（例如本地 CPI 波动 0.4%、劳动参与率变化 1.5%、抑郁量表 PHQ-9 下降 0.15 SD）。
    - 独立样本每组基线样本量：
-     $$n_0 = \frac{2(z_{1-\alpha/2} + z_{1-\beta})^2}{d^2} = \frac{2(1.96 + 0.84)^2}{0.15^2} = \mathbf{697}\text{ 户}$$
+
+$$
+n_0 = \frac{2(z_{1-\alpha/2} + z_{1-\beta})^2}{d^2} = \frac{2(1.96 + 0.84)^2}{0.15^2} = \mathbf{697}\text{ 户}
+$$
+
    - 计入社区内聚集效应（组内相关系数 $\rho_{\text{ICC}} = 0.03$，每社区追踪 $m = 200$ 户），**设计效应（Design Effect）**为：
-     $$\text{DEFF} = 1 + (m - 1)\rho_{\text{ICC}} = 1 + 199 \times 0.03 = \mathbf{6.97}$$
+
+$$
+\text{DEFF} = 1 + (m - 1)\rho_{\text{ICC}} = 1 + 199 \times 0.03 = \mathbf{6.97}
+$$
+
    - 单饱和度组需追踪 $697 \times 6.97 = \mathbf{4,858}$ 户（约 25 个社区集群）；4 档饱和度 $\times$ 3 类城市群 $\implies$ 需在 800 万人口沙盒区内布设 **~6 万户（约 18 万人）高频微观因果追踪面板**，并采用 **Benjamini-Hochberg FDR 程序**控制多指标多重假设检验假阳性率。
 
 ### 4.4 宏观熔断的 CUSUM 变点检验与语料版税的经验贝叶斯防刷榜
 
 1. **宏观加速档位去噪触发（CUSUM 控制图）**：为避免单月季节性失业波动误触发 AVAC 税率上调，对城镇结构性失业率 $u_t$ 部署累积和变点检测统计量：
-   $$S_t = \max\big(0,\; S_{t-1} + (u_t - \mu_0 - k)\big)$$
+
+$$
+S_t = \max\big(0,\; S_{t-1} + (u_t - \mu_0 - k)\big)
+$$
+
    设定控制阈 $h$ 使误报率 $\alpha < 0.01$（平均误报周期 $\text{ARL}_0 > 120$ 个月）；仅当 $S_t > h$（确认结构性趋势跃迁）时，自动激活危机加速档位，60 天内通过数币直达兜底。
 2. **原创语料版税的经验贝叶斯收缩（Empirical Bayes / James-Stein Shrinkage）**：通过 TRAK 影响函数 + 蒙特卡洛 Shapley 抽样计算单件人类原创作品对大模型推理的归因贡献 $\hat{w}_k$ 时，小众刷单作品易出现高方差伪峰值。引入经验贝叶斯收缩估计量：
-   $$\tilde{w}_k = \frac{\tau_0^2}{\tau_0^2 + \sigma_k^2 / n_k} \hat{w}_k + \frac{\sigma_k^2 / n_k}{\tau_0^2 + \sigma_k^2 / n_k} \mu_{\text{prior}}$$
+
+$$
+\tilde{w}_k = \frac{\tau_0^2}{\tau_0^2 + \sigma_k^2 / n_k} \hat{w}_k + \frac{\sigma_k^2 / n_k}{\tau_0^2 + \sigma_k^2 / n_k} \mu_{\text{prior}}
+$$
+
    当异常刷单样本量小或方差 $\sigma_k^2$ 异常高时，系统自动将其归因权重向先验均值 $\mu_{\text{prior}}$ 收缩，从统计学底层封死“黑产刷语料骗版税”的套利漏洞！
 
 ---
@@ -266,7 +327,11 @@ $$\operatorname{Var}(W_t) = \operatorname{Var}(w_t L_t) + \operatorname{Var}(D_t
 根据自我决定理论（自主权、胜任感、归属感），通过 **HVP 人类价值激励池（T2 2.23 万亿 $\to$ T3 8.40 万亿）** 建立独立于生产端的新尊严秩序：
 1. **国家“照护与社区互助时间银行”并网系统**：应对 2025 年 3.23 亿、2035 年超 4 亿的 60+ 老龄人口真实情感陪伴需求，将家庭照护、陪伴老人、社区育幼、残障帮扶、心理支持与环保志愿纳入可验证的国民贡献账本，按月由 HVP 发放免税尊严津贴。
 2. **基于二次方资助（Quadratic Funding）的公民原创与探索微资助**：
-   $$G_i = \left(\sum_{j=1}^{M} \sqrt{c_{i,j}}\right)^2$$
+
+$$
+G_i = \left(\sum_{j=1}^{M} \sqrt{c_{i,j}}\right)^2
+$$
+
    国家每年向全体公民发放不可提现的“文化与科学探索投票券”，按二次方公式撬动 HVP 公共配捐。10,000 名普通人每人投 1 元撬动的配捐系数（$10^8$）是 1 名寡头投 10,000 元（$10^4$）的 **10,000 倍**，在机制设计上将“价值定义权”彻底交还给普通人的真实热爱。
 3. **闲置商业地产转型“免费第三空间”**：批量收储 AI 办公替代释放的空置写字楼与商铺，改造为全民免费社区工坊、体育馆、小剧场、非遗手作室与自然营地，以高密度真实线下联结对冲“奶头乐”算法沉迷（同步立法严禁商业 AI 伴侣使用成瘾性暗黑操控算法）。
 4. **教育范式去应试化与《公民尊严宪章》**：K-12 用免费 AI 导师压缩 50% 应试知识耗时，将一半校园时间转向体育竞技、物理动手实验、艺术创作与哲学思辨；中高考转向“基础达标制 + 开放项目集 + 提出真问题能力”；法律上正式将分红命名为**“公民文明股红利”**（彻底去污名化），并将**国民尊严与繁荣指数（GDI）**与 GDP 并列纳入国家核心考核。

@@ -1,0 +1,67 @@
+=== A. CES production: labor share vs AI efficiency A and elasticity of substitution sigma ===
+sigma=0.5: A=  1: sL=0.550 | A= 10: sL=0.924 | A=100: sL=0.992
+sigma=1.0: A=  1: sL=0.550 | A= 10: sL=0.550 | A=100: sL=0.550
+sigma=1.5: A=  1: sL=0.550 | A= 10: sL=0.362 | A=100: sL=0.208
+sigma=3.0: A=  1: sL=0.550 | A= 10: sL=0.208 | A=100: sL=0.054
+
+=== B. Baumol two-sector: employment share of human-presence sector ===
+consumption elasticity eps=0.5: t= 0:  50.0% | t=10:  59.3% | t=20:  67.9% | t=30:  75.5%
+consumption elasticity eps=0.8: t= 0:  50.0% | t=10:  53.7% | t=20:  57.4% | t=30:  61.1%
+consumption elasticity eps=1.5: t= 0:  50.0% | t=10:  40.7% | t=20:  32.1% | t=30:  24.5%
+
+=== C. Optimal top/rent tax (Saez: tau* = 1/(1+a*e)) and Laffer peak 1/(1+e) ===
+Pareto a=1.5, elasticity e=0.00: tau*=100.0%  (Laffer peak on the base 100%)
+Pareto a=1.5, elasticity e=0.25: tau*= 72.7%  (Laffer peak on the base 80%)
+Pareto a=1.5, elasticity e=0.50: tau*= 57.1%  (Laffer peak on the base 67%)
+Pareto a=2.0, elasticity e=0.00: tau*=100.0%  (Laffer peak on the base 100%)
+Pareto a=2.0, elasticity e=0.25: tau*= 66.7%  (Laffer peak on the base 80%)
+Pareto a=2.0, elasticity e=0.50: tau*= 50.0%  (Laffer peak on the base 67%)
+tau=0.3, e=0.25: revenue index 0.274, Harberger DWL  1.6% of base, DWL/revenue  5.9%
+tau=0.5, e=0.25: revenue index 0.420, Harberger DWL  6.2% of base, DWL/revenue 14.9%
+tau=0.7, e=0.25: revenue index 0.518, Harberger DWL 20.4% of base, DWL/revenue 39.4%
+
+=== D. Monte Carlo uncertainty propagation (100,000 draws) ===
+China dividend in 10y (RMB/person/yr, 2025 prices): median 9,839, 90% interval [3,863, 19,477]
+Steady-state structural unemployment U*: median 12.6%, 90% interval [5.9%, 23.3%]
+Residual demand gap after dividend (% GDP): median 3.16%, 90% interval [1.12%, 7.00%]
+P(dividend >= 9,000 RMB floor) = 56.7%
+P(U* > 10%) = 71.2%
+Global sensitivity (Spearman rank corr.):
+  dividend vs dS_K +0.94, tau +0.23, growth +0.22
+  U* vs delta +0.76, r -0.61
+
+=== E. Distribution: Gini & poverty, synthetic population (n=100,000) ===
+Pre-AI (sL=0.55, U=5%)                     Gini 0.342 | top-1% share  9.3% | poverty (<50% pre-AI median)  7.8%
+Post-AI, no dividend (sL=0.35, U=15%)      Gini 0.388 | top-1% share 12.8% | poverty (<50% pre-AI median) 10.8%
+Post-AI + dividend tau=0.5 (10% GDP)       Gini 0.345 | top-1% share 11.0% | poverty (<50% pre-AI median)  7.6%
+Post-AI + dividend tau=0.7 (14% GDP)       Gini 0.328 | top-1% share 10.3% | poverty (<50% pre-AI median)  6.6%
+
+=== F. Trigger reliability: CUSUM on quarterly capital-share deviations (noise sd 0.8pp) ===
+k=0.4pp h=3.2pp: false-alarm ARL0 ~  237 quarters (  59 yr); detection of 1pp/yr ramp after ~ 6.2 quarters
+k=0.4pp h=4.0pp: false-alarm ARL0 ~  326 quarters (  82 yr); detection of 1pp/yr ramp after ~ 6.9 quarters
+
+=== G. Bayesian test of Feng Ji's hypothesis via new-task employment growth ===
+World where Feng Ji is right   median P(H_F | data) by year 1..8: 0.68 0.82 0.91 0.95 0.98 0.99 1.00 1.00
+World where history repeats    median P(H_F | data) by year 1..8: 0.32 0.17 0.09 0.04 0.02 0.01 0.00 0.00
+
+=== H. Pilot design: clustering and multiple outcomes ===
+cluster size 50, ICC 0.02: design effect 1.98 -> 16,318 per arm (327 clusters)
+cluster size 50, ICC 0.05: design effect 3.45 -> 28,433 per arm (569 clusters)
+cluster size 200, ICC 0.05: design effect 10.95 -> 90,243 per arm (452 clusters)
+Bonferroni for 8 primary KPIs inflates n by 1.63x
+
+=== I. Housing capitalization of the dividend: share lost to rents = h*eta/(eps_s+eps_d) ===
+housing supply elasticity 0.2: 23.3% of dividend captured by landlords
+housing supply elasticity 0.5: 17.5% of dividend captured by landlords
+housing supply elasticity 1.5:  9.5% of dividend captured by landlords
+housing supply elasticity 3.0:  5.7% of dividend captured by landlords
+
+=== J. Jevons paradox: why cheaper intelligence 'feeds the parasite' ===
+price elasticity of compute demand 0.7: 10x cheaper -> usage x  5.0, total spend/energy x0.50
+price elasticity of compute demand 1.0: 10x cheaper -> usage x 10.0, total spend/energy x1.00
+price elasticity of compute demand 1.5: 10x cheaper -> usage x 31.6, total spend/energy x3.16
+
+=== K. Piketty: capital share alpha = r*beta, beta = s/g ===
+s=0.12 g=0.03 r=0.05: wealth/income beta=4.0, capital share alpha=20%
+s=0.15 g=0.02 r=0.06: wealth/income beta=7.5, capital share alpha=45%
+s=0.20 g=0.02 r=0.06: wealth/income beta=10.0, capital share alpha=60%
